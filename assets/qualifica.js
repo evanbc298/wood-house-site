@@ -84,13 +84,17 @@
     '.whq-ok{text-align:center;padding:8px 0 4px;}.whq-ok .ic{width:54px;height:54px;border-radius:50%;background:#E3F5EC;color:#128C5E;font-size:28px;line-height:54px;margin:0 auto 12px;}' +
     '.whq-ok p{font-size:14.5px;color:#6B3A1E;line-height:1.55;margin:8px 0 0;}';
 
+  // 29/11 (Evan): primeira pergunta = o que quer construir; rancho e celeiro pulam a de quartos
   var PERGS = [
+    { n: 'tipo', t: 'O que você quer construir?', o: [['Casa', 'Casa'], ['Chalé ou cabana', 'Chalé ou cabana'], ['Rancho', 'Rancho'], ['Celeiro', 'Celeiro']] },
     { n: 'terreno', t: 'Você já possui terreno?', o: [['Sim, já tenho o terreno', 'Sim, já tenho'], ['Não, ainda estou procurando', 'Ainda procurando']] },
     { n: 'prazo', t: 'Quando pretende iniciar a obra?', o: [['Imediato', 'Imediato'], ['Em até 6 meses', 'Em até 6 meses'], ['Ainda pesquisando, sem prazo definido', 'Ainda pesquisando']] },
     { n: 'quartos', t: 'Quantos quartos?', o: [['2', '2'], ['3', '3'], ['4 ou mais', '4 ou mais']] },
-    { n: 'faixa', t: 'Quanto pretende investir na casa?', o: [['Até R$ 250 mil', 'Até R$ 250 mil'], ['R$ 250 mil a R$ 350 mil', 'R$ 250 a 350 mil'], ['R$ 350 mil a R$ 450 mil', 'R$ 350 a 450 mil'], ['Acima de R$ 450 mil', 'Acima de R$ 450 mil']] }
+    { n: 'faixa', t: 'Quanto pretende investir na obra?', o: [['Até R$ 250 mil', 'Até R$ 250 mil'], ['R$ 250 mil a R$ 350 mil', 'R$ 250 a 350 mil'], ['R$ 350 mil a R$ 450 mil', 'R$ 350 a 450 mil'], ['Acima de R$ 450 mil', 'Acima de R$ 450 mil']] }
   ];
   var TOTAL = PERGS.length + 2;       // + cidade + nome e WhatsApp
+  var IDX_QUARTOS = 3;
+  function semQuartos() { var r = fundo && fundo.querySelector('input[name="whq_tipo"]:checked'); return !!r && /Rancho|Celeiro/.test(r.value); }
 
   var fundo, caixa, passo = 0, linkOriginal = '', resp = {};
 
@@ -102,7 +106,7 @@
     var h = '<div class="whq"><button type="button" class="whq-x" aria-label="Fechar">&times;</button>' +
       '<div id="whqForm"><div class="whq-topo"><h2>Antes de te chamar</h2><span class="whq-conta" id="whqConta"></span></div>' +
       '<div class="whq-barra"><i id="whqBarra"></i></div>' +
-      '<p class="whq-dica" id="whqDica">Seis perguntas rápidas, para a gente já te responder com o que serve para o seu caso.</p>';
+      '<p class="whq-dica" id="whqDica">Perguntas rápidas, menos de um minuto, para a gente já te responder com o que serve para o seu caso.</p>';
     PERGS.forEach(function (p) {
       h += '<div class="whq-perg"><span class="whq-rot">' + esc(p.t) + '</span><div class="whq-chips">' +
         p.o.map(function (o) { return '<label><input type="radio" name="whq_' + p.n + '" value="' + esc(o[0]) + '"><span>' + esc(o[1]) + '</span></label>'; }).join('') + '</div></div>';
@@ -118,7 +122,7 @@
       '<p class="whq-lgpd">Usamos esses dados só para falar com você sobre o seu projeto. <a href="/politica-privacidade.html" target="_blank" rel="noopener">Política de privacidade</a>.</p></div>' +
       '<div class="whq-erro" id="whqErro" role="alert"></div>' +
       '<div class="whq-rodape"><button type="button" class="whq-volta" id="whqVolta">&lsaquo; Voltar</button>' +
-      '<a class="whq-direto" id="whqDireto" target="_blank" rel="noopener">Prefiro ir direto ao WhatsApp</a></div></div>' +
+      '</div></div>' +
       '<div class="whq-ok" id="whqOk" style="display:none"><div class="ic">&#10003;</div><h2>Recebemos, obrigado!</h2>' +
       '<p>A nossa equipe vai te chamar no WhatsApp. Se preferir, você já pode abrir a conversa agora.</p>' +
       '<a class="whq-btn" id="whqAbrir" target="_blank" rel="noopener">Abrir o WhatsApp</a></div></div>';
@@ -148,7 +152,6 @@
     ['whqNome', 'whqFone', 'whqCidade'].forEach(function (id) { el(id).addEventListener('input', function () { erro(''); }); });
     el('whqEnviar').addEventListener('click', envia);
     // Quem pula a pergunta tambem conta como "ja passou por aqui".
-    el('whqDireto').addEventListener('click', function () { marcaRespondeu(); evento('site_pulou_perguntas'); setTimeout(fecha, 100); });
     el('whqAbrir').addEventListener('click', function () { setTimeout(fecha, 100); });
   }
   function el(id) { return document.getElementById(id); }
@@ -156,6 +159,7 @@
   function evento(n) { try { window.clarity('event', n); } catch (e) { /* sem Clarity */ } }
 
   function mostra(n, foco) {
+    if (n === IDX_QUARTOS && semQuartos()) n += (n > passo ? 1 : -1);
     passo = Math.max(0, Math.min(TOTAL - 1, n));
     var ps = fundo.querySelectorAll('.whq-perg');
     for (var i = 0; i < ps.length; i++) ps[i].classList.toggle('on', i === passo);
@@ -171,14 +175,14 @@
   function abre(href) {
     if (!fundo) monta();
     linkOriginal = href;
-    el('whqDireto').href = href; el('whqAbrir').href = href;
+    el('whqAbrir').href = href;
     el('whqForm').style.display = ''; el('whqOk').style.display = 'none';
     mostra(0);
     fundo.classList.add('on');
     document.documentElement.style.overflow = 'hidden';
     evento('site_abriu_perguntas');
   }
-  function fecha() { if (fundo) fundo.classList.remove('on'); document.documentElement.style.overflow = ''; }
+  function fecha() { if (fundo && fundo.classList.contains('on') && el('whqForm').style.display !== 'none') evento('site_desistiu_passo_' + (passo + 1)); if (fundo) fundo.classList.remove('on'); document.documentElement.style.overflow = ''; }
 
   // DE ONDE ELA VEIO (15/10/2026, Google Ads). O anuncio traz o codigo do clique (gclid, ou gbraid/wbraid no
   // iPhone) e a campanha (utm_*) so na PRIMEIRA pagina. Se a pessoa navega e responde em outra pagina, isso
@@ -265,13 +269,13 @@
   function envia() {
     if (el('whqHp').value) return;
     var d = {
-      terreno: marcado('terreno'), prazo: marcado('prazo'), dormitorios: marcado('quartos'), faixa_investimento: marcado('faixa'),
+      terreno: marcado('terreno'), prazo: marcado('prazo'), dormitorios: semQuartos() ? '' : marcado('quartos'), faixa_investimento: marcado('faixa'),
       regiao: el('whqCidade').value.trim(), nome: el('whqNome').value.trim(), telefone: el('whqFone').value.replace(/\D/g, ''),
-      origem: DO_INSTAGRAM ? 'Instagram' : 'Site', nota_extra: contexto(),
+      origem: DO_INSTAGRAM ? 'Instagram' : 'Site', nota_extra: 'Quer construir: ' + marcado('tipo') + ' | ' + contexto(), tipo: marcado('tipo'),
       clique: origemClique.clique || '', clique_tipo: origemClique.tipo || '', utm_source: origemClique.utm_source || '',
       canal: canal.canal || '', entrada: canal.entrada || ''
     };
-    var faltas = [[!d.terreno, 0], [!d.prazo, 1], [!d.dormitorios, 2], [!d.faixa_investimento, 3], [!d.regiao, 4]];
+    var faltas = [[!marcado('tipo'), 0], [!d.terreno, 1], [!d.prazo, 2], [!d.dormitorios && !semQuartos(), 3], [!d.faixa_investimento, 4], [!d.regiao, 5]];
     for (var i = 0; i < faltas.length; i++) if (faltas[i][0]) { mostra(faltas[i][1]); erro('Falta responder esta.'); return; }
     if (!d.nome) { erro('Informe o seu nome.'); return; }
     if (d.telefone.length < 10) { erro('Informe o WhatsApp com DDD.'); return; }
@@ -313,7 +317,7 @@
     if (a) avisaClique(a.getAttribute('href'));
     if (!a || a.hasAttribute('data-direto')) return;
     if (fundo && fundo.contains(a)) return;                 // os links de dentro da propria janela
-    if (a.closest('footer') || FORA.test(a.getAttribute('href') || '')) return;
+    if (FORA.test(a.getAttribute('href') || '')) return;
     if (jaRespondeu()) return;
     if (e.ctrlKey || e.metaKey || e.shiftKey || e.button === 1) return;
     e.preventDefault();
