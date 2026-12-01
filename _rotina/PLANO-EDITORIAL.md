@@ -42,8 +42,6 @@ ferir alguma regra, trocar por `[-]`, escrever o motivo no fim da linha e seguir
 O leitor é quem quer investir numa casa de madeira bonita e imponente: nunca escrever para
 quem procura a opção mais barata.
 
-- [-] **projeto sobrado de madeira** (#81) · sinais da busca: casa de padrão, intenção de compra · já respondido em `projeto-casa-de-madeira-2-andares.html` (tem seção dedicada ao exemplo Sobrado Maringá e ao investimento num sobrado)
-- [x] **rancho de madeira com churrasqueira** (#180) · sinais da busca: casa de padrão, tempo com a família · `rancho-madeira-nobre-churrasqueira.html`
 - [ ] **sobrado de madeira e alvenaria** (#1080) · sinais da busca: casa de padrão, dúvida de quem está decidindo
 - [ ] **sobrado de madeira valor** (#77) · sinais da busca: casa de padrão, intenção de compra
 <!-- PESQUISADOR:FIM -->
