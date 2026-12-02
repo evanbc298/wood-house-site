@@ -868,6 +868,34 @@
       flex-shrink: 0;
     }
 
+
+    /* ─── FORMAS DE PAGAMENTO (02/12/2026) ─── */
+    #pagamento { background: var(--bg2); padding: 96px 80px; }
+    #pagamento .pg-head { max-width: 760px; margin-bottom: 48px; }
+    #pagamento h2 { font-family:'Poppins',sans-serif; font-size:clamp(28px,2.6vw,42px); font-weight:800; color:var(--dark); line-height:1.15; margin-bottom:18px; }
+    #pagamento .pg-head p { font-size:16px; color:rgba(26,8,0,0.68); line-height:1.72; }
+    .pg-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+    .pg-card { background:#FFF9EE; border:1px solid rgba(187,149,92,0.28); border-radius:14px; padding:34px 30px 30px; display:flex; flex-direction:column; }
+    .pg-card.destaque { background:var(--dark); border-color:var(--dark); }
+    .pg-num { font-family:'Poppins',sans-serif; font-size:13px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--gold2); margin-bottom:14px; }
+    .pg-card.destaque .pg-num { color:var(--gold); }
+    .pg-card h3 { font-family:'Poppins',sans-serif; font-size:22px; font-weight:700; color:var(--dark); line-height:1.25; margin-bottom:14px; }
+    .pg-card.destaque h3 { color:#FFF5E3; }
+    .pg-card p { font-size:15px; color:rgba(26,8,0,0.70); line-height:1.7; margin-bottom:18px; }
+    .pg-card.destaque p { color:rgba(255,245,227,0.74); }
+    .pg-card ul { list-style:none; padding:0; margin:0 0 24px; display:grid; gap:9px; }
+    .pg-card li { display:flex; gap:10px; font-size:14px; color:rgba(26,8,0,0.78); line-height:1.5; }
+    .pg-card.destaque li { color:rgba(255,245,227,0.82); }
+    .pg-card li::before { content:''; width:7px; height:7px; margin-top:7px; background:var(--gold); border-radius:2px; flex-shrink:0; }
+    .pg-link { margin-top:auto; font-family:'Poppins',sans-serif; font-size:14px; font-weight:600; color:var(--gold2); text-decoration:none; }
+    .pg-card.destaque .pg-link { color:var(--gold); }
+    .pg-link:hover { text-decoration:underline; }
+    .pg-rodape { margin-top:40px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:20px; }
+    .pg-rodape p { font-size:14px; color:rgba(26,8,0,0.55); max-width:620px; line-height:1.6; }
+    .pg-btn { display:inline-block; background:var(--gold); color:var(--dark); font-family:'Poppins',sans-serif; font-size:13px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; padding:15px 28px; border-radius:8px; text-decoration:none; transition:background .2s; }
+    .pg-btn:hover { background:var(--gold2); }
+    @media (max-width: 900px) { #pagamento { padding:64px 24px; } .pg-grid { grid-template-columns:1fr; } }
+
     /* ─── PARCEIROS ─── */
     #parceiros {
       display: grid;
@@ -2429,6 +2457,54 @@
       <div class="madeira-item">Cambará</div>
       <div class="madeira-item">Angelim</div>
       <div class="madeira-item">Sucupira</div>
+    </div>
+  </section>
+
+  <!-- ═══ FORMAS DE PAGAMENTO (02/12/2026): sem valores em reais, de propósito (regra do site) ═══ -->
+  <section id="pagamento">
+    <div class="pg-head">
+      <div class="section-tag">Formas de pagamento</div>
+      <h2>Três caminhos para<br>construir a sua casa.</h2>
+      <p>A forma tradicional continua a mesma: 70% na entrega da madeira, 20% com o telhado pronto e 10% na entrega das chaves. Para quem prefere organizar o investimento de outro jeito, existem mais dois caminhos, e a nossa equipe acompanha cada um deles com você.</p>
+    </div>
+    <div class="pg-grid">
+      <div class="pg-card destaque">
+        <div class="pg-num">Direto com a construtora</div>
+        <h3>Plano Direto<br>Wood House</h3>
+        <p>Você paga a sua casa direto para quem constrói, em etapas, sem banco e sem análise de crédito imobiliário.</p>
+        <ul>
+          <li>10% na assinatura do contrato</li>
+          <li>60% em 12 parcelas mensais fixas</li>
+          <li>20% com o telhado pronto e 10% na chave</li>
+        </ul>
+        <a class="pg-link" href="plano-direto.html">Ver como funciona →</a>
+      </div>
+      <div class="pg-card">
+        <div class="pg-num">Com garantia de imóvel</div>
+        <h3>Crédito com garantia<br>de um imóvel seu</h3>
+        <p>Um imóvel que você já tem vira a garantia do crédito. O prazo é longo e a taxa costuma ser bem menor que a de um empréstimo comum.</p>
+        <ul>
+          <li>Como a garantia é o imóvel que você já tem, a casa nova pode ser de madeira</li>
+          <li>O dinheiro sai em seu nome e paga a obra nas etapas de sempre</li>
+          <li>Orientamos o caminho com o seu banco</li>
+        </ul>
+        <a class="pg-link" href="https://wa.me/554730910877?text=Ol%C3%A1!%20Quero%20conversar%20sobre%20as%20formas%20de%20pagamento%20da%20minha%20casa%20Wood%20House." target="_blank">Conversar sobre esta opção →</a>
+      </div>
+      <div class="pg-card">
+        <div class="pg-num">Para quem planeja</div>
+        <h3>Consórcio<br>imobiliário</h3>
+        <p>Para quem tem tempo até começar a obra. A carta de crédito contemplada pode ser usada na construção da casa no seu terreno.</p>
+        <ul>
+          <li>Sem juros, apenas a taxa de administração</li>
+          <li>Você usa a carta para pagar as etapas da obra</li>
+          <li>Ajustamos o cronograma ao momento da contemplação</li>
+        </ul>
+        <a class="pg-link" href="https://wa.me/554730910877?text=Ol%C3%A1!%20Quero%20conversar%20sobre%20as%20formas%20de%20pagamento%20da%20minha%20casa%20Wood%20House." target="_blank">Conversar sobre esta opção →</a>
+      </div>
+    </div>
+    <div class="pg-rodape">
+      <p>Cada caso é conversado com calma: o modelo, o terreno e o momento da sua família definem o melhor caminho. As condições são apresentadas na proposta, por escrito.</p>
+      <a href="https://wa.me/554730910877?text=Ol%C3%A1!%20Quero%20conversar%20sobre%20as%20formas%20de%20pagamento%20da%20minha%20casa%20Wood%20House." target="_blank" class="pg-btn">Falar com um consultor</a>
     </div>
   </section>
 
