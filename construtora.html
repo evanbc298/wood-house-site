@@ -826,6 +826,23 @@
     }
 
 
+
+    /* ─── PROCESSO v2 (02/12/2026): foto real de cada etapa no topo do cartão ─── */
+    .step { padding: 0 0 28px; overflow: hidden; display: flex; flex-direction: column; }
+    .step .step-img {
+      width: 100%; height: auto; aspect-ratio: 4 / 5; border-radius: 0; border: 0;
+      margin-bottom: 22px; background-color: var(--bg2); cursor: zoom-in;
+      transition: transform .5s ease;
+    }
+    .step:hover .step-img { transform: scale(1.03); }
+    .step .step-num, .step h3, .step p { padding: 0 24px; }
+    .step-cap { padding: 0 24px; margin-top: auto; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: rgba(92,26,0,0.45); padding-top: 14px; }
+    /* madeiras com a foto das espécies */
+    #madeiras.com-foto { grid-template-columns: 1.1fr 0.9fr 1.2fr; }
+    .madeiras-foto { border-radius: 14px; overflow: hidden; aspect-ratio: 4 / 3; background-size: cover; background-position: center; box-shadow: 0 10px 40px rgba(0,0,0,0.25); }
+    @media (max-width: 1100px) { #madeiras.com-foto { grid-template-columns: 1fr 1fr; } .madeiras-foto { grid-column: 1 / -1; } }
+    @media (max-width: 900px) { #madeiras.com-foto { grid-template-columns: 1fr; } }
+
     /* ─── MADEIRAS ─── */
     #madeiras {
       background: var(--brown);
@@ -2405,24 +2422,25 @@
     </div>
     <div class="steps">
       <div class="step">
-        <div class="step-img" style="background:rgba(205,169,108,0.12);">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg>
-        </div>
+        <div class="step-img" data-amplia data-bg="assets/processo-1-terreno.jpg" style="background-position:center 30%;" role="img" aria-label="O fundador da Wood House revisando o projeto no terreno do cliente"></div>
         <div class="step-num">01</div>
         <h3>Seu terreno,<br>seu projeto</h3>
         <p>Visitamos o terreno e desenvolvemos um projeto autoral pensado para o local, a família e o estilo de vida.</p>
+        <div class="step-cap">Obra real · Blumenau</div>
       </div>
       <div class="step">
-        <div class="step-img" data-amplia data-bg="assets/obra-equipe.jpg" role="img" aria-label="Madeira nobre selecionada chegando na obra"></div>
+        <div class="step-img" data-amplia data-bg="assets/processo-2-madeira.jpg" role="img" aria-label="Tábuas de madeira nobre selecionada chegando na obra"></div>
         <div class="step-num">02</div>
         <h3>Madeira nobre<br>selecionada</h3>
         <p>Selecionamos e entregamos em obra a madeira nobre. Sem terceiros, sem commodity. Material de qualidade comprovada.</p>
+        <div class="step-cap">Obra real · Blumenau</div>
       </div>
       <div class="step">
-        <div class="step-img" data-amplia data-bg="assets/equipe-obra.jpg" role="img" aria-label="Equipe Wood House montando estrutura e fechamento em madeira nobre"></div>
+        <div class="step-img" data-amplia data-bg="assets/processo-3-fechamento.jpg" style="background-position:40% center;" role="img" aria-label="Casa Wood House em fase de fechamento, com a varanda e a chaminé"></div>
         <div class="step-num">03</div>
         <h3>Estrutura e<br>fechamento</h3>
         <p>Nossa equipe executa fundação, estrutura e revestimento. Controlamos cada fase da obra do início ao fim.</p>
+        <div class="step-cap">Obra real</div>
       </div>
       <div class="step">
         <div class="step-img" data-amplia data-bg="assets/obra-interior.jpg" role="img" aria-label="Acabamento artesanal em andamento, interior em madeira nobre"></div>
@@ -2431,16 +2449,17 @@
         <p>Lareira, teto em madeira aparente, esquadrias, deck. Os detalhes que fazem a diferença entre uma obra e uma casa.</p>
       </div>
       <div class="step">
-        <div class="step-img" data-amplia data-bg="assets/vaticano-1.jpg" role="img" aria-label="Modelo Vaticano entregue, casa de madeira nobre pronta"></div>
+        <div class="step-img" data-amplia data-bg="assets/processo-5-pronta.jpg" style="background-position:30% center;" role="img" aria-label="Casa Wood House entregue: sala com tesouras aparentes, lareira e vidro para o açude"></div>
         <div class="step-num">05</div>
         <h3>Chave<br>na mão</h3>
         <p>Entrega completa. Você recebe a casa pronta para morar. Do projeto à última demão de acabamento.</p>
+        <div class="step-cap">Obra real · casa entregue</div>
       </div>
     </div>
   </section>
 
   <!-- ═══ MADEIRAS ═══ -->
-  <section id="madeiras">
+  <section id="madeiras" class="com-foto">
     <div>
       <div class="section-tag" style="color:var(--gold);">Nossos materiais</div>
       <h2>Madeira nobre de verdade,<br>escolhida a dedo.</h2>
@@ -2458,6 +2477,7 @@
       <div class="madeira-item">Angelim</div>
       <div class="madeira-item">Sucupira</div>
     </div>
+    <div class="madeiras-foto" data-amplia data-bg="assets/madeiras-nobres.jpg" role="img" aria-label="Tábuas de madeira nobre de espécies diferentes lado a lado"></div>
   </section>
 
   <!-- ═══ FORMAS DE PAGAMENTO (02/12/2026): sem valores em reais, de propósito (regra do site) ═══ -->
