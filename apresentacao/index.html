@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Wood House · Apresentação</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#FFF5E3;--brown:#5C1A00;--dark:#1A0800;--gold:#CDA96C;--muted:rgba(92,26,0,.6);--wpp:#25D366}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--dark);color:#fff;font-family:Inter,system-ui,sans-serif;-webkit-user-select:none;user-select:none;overflow-x:hidden}
+  img{display:block;width:100%;-webkit-user-drag:none;pointer-events:none}
+  video{display:block;width:100%}
+  h1,h2,h3{font-family:Poppins,sans-serif;line-height:1.1}
+  .tag{font:600 11px/1 Poppins;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+  #prog{position:fixed;top:0;left:0;height:4px;width:0;background:var(--gold);z-index:60}
+  .logo{position:absolute;top:22px;left:22px;z-index:3;width:112px}
+
+  /* CAPA */
+  .capa{position:relative;height:100svh;min-height:560px;display:flex;align-items:flex-end;overflow:hidden}
+  .fundo{position:absolute;inset:0;height:100%;object-fit:cover;animation:zoom 22s ease-in-out infinite alternate}
+  @keyframes zoom{from{transform:scale(1)}to{transform:scale(1.14)}}
+  .capa:after,.tela:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,8,0,.1) 30%,rgba(26,8,0,.85) 100%);pointer-events:none}
+  .capa .in{position:relative;z-index:2;padding:0 24px 40px;width:100%;max-width:620px}
+  .capa h1{font-size:36px;font-weight:800;margin-bottom:12px}
+  .capa h1 em{font-style:normal;color:var(--gold)}
+  .capa p{font-size:16px;line-height:1.5;opacity:.9;margin-bottom:22px}
+
+  /* QUIZ */
+  .quiz{padding:40px 22px 30px;max-width:620px;margin:0 auto}
+  .quiz h2{font-size:24px;margin-bottom:6px}
+  .quiz .sub{opacity:.7;font-size:14px;margin-bottom:18px}
+  .ops{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:28px}
+  .op{position:relative;border-radius:14px;overflow:hidden;border:2px solid transparent;cursor:pointer;background:#2a1408;transition:transform .2s,border-color .2s}
+  .op img{aspect-ratio:3/4;object-fit:cover;opacity:.85}
+  .op b{position:absolute;left:0;right:0;bottom:0;padding:22px 8px 9px;font:700 14px Poppins;text-align:center;background:linear-gradient(transparent,rgba(26,8,0,.9))}
+  .op.sel{border-color:var(--gold);transform:scale(1.03)}
+  .op.sel:before{content:"✓";position:absolute;top:8px;right:8px;z-index:2;width:24px;height:24px;border-radius:50%;background:var(--gold);color:var(--dark);font:800 14px/24px Poppins;text-align:center}
+  .chips{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{padding:13px 16px;border-radius:30px;border:1.5px solid rgba(255,255,255,.25);font:600 14px Poppins;cursor:pointer;transition:all .2s}
+  .chip.sel{background:var(--gold);border-color:var(--gold);color:var(--dark)}
+  .aviso{margin-top:22px;padding:14px 16px;border-radius:14px;background:rgba(205,169,108,.12);color:var(--gold);font:600 14px/1.45 Poppins;display:none}
+  .aviso.on{display:block;animation:surge .5s}
+
+  /* telas em cheio */
+  .tela{position:relative;height:92svh;min-height:520px;overflow:hidden;display:flex;align-items:flex-end}
+  .tela img,.tela video{position:absolute;inset:0;height:100%;object-fit:cover}
+  .tela .in{position:relative;z-index:2;padding:0 24px 34px;max-width:620px}
+  .tela h2{font-size:28px;font-weight:800}
+  .tela p{margin-top:8px;opacity:.85;font-size:15px}
+
+  /* filme */
+  .filme{padding:46px 0 10px}
+  .filme .cab{padding:0 22px;max-width:620px;margin:0 auto 16px}
+  .filme h2{font-size:26px}
+  .quadro{position:relative;max-width:430px;margin:0 auto;border-radius:20px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+  .quadro video{aspect-ratio:9/16;object-fit:cover}
+  .som{position:absolute;right:12px;bottom:12px;background:rgba(0,0,0,.55);color:#fff;border:0;border-radius:30px;padding:9px 14px;font:600 12px Poppins;cursor:pointer}
+
+  /* galeria de arrastar */
+  .gal{padding:50px 0 20px}
+  .gal .cab{padding:0 22px;max-width:620px;margin:0 auto 16px}
+  .gal h2{font-size:26px}
+  .trilho{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 22px 14px;scrollbar-width:none}
+  .trilho::-webkit-scrollbar{display:none}
+  .card{flex:0 0 82%;max-width:420px;scroll-snap-align:center;border-radius:18px;overflow:hidden;background:#2a1408;position:relative}
+  .card img{aspect-ratio:4/5;object-fit:cover}
+  .card .rot{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 16px;background:linear-gradient(transparent,rgba(26,8,0,.92))}
+  .card h3{font-size:21px}
+  .card span{font-size:13px;color:var(--gold);font-weight:600}
+  .dica{padding:0 22px;max-width:620px;margin:0 auto;font:600 12px Poppins;color:var(--gold);opacity:.8}
+  .dica i{display:inline-block;animation:arrasta 1.6s infinite;font-style:normal}
+  @keyframes arrasta{50%{transform:translateX(8px)}}
+
+  /* obra real */
+  .obra{background:var(--bg);color:var(--brown);padding:50px 0 34px}
+  .obra .cab{padding:0 22px;max-width:620px;margin:0 auto 16px}
+  .obra h2{font-size:26px}
+  .obra .card{background:#e9dcc4}
+  .selo{position:absolute;left:12px;top:12px;background:rgba(26,8,0,.72);color:#fff;font:600 11px Poppins;padding:7px 11px;border-radius:30px}
+  .selo i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#ff4d3d;margin-right:6px;animation:pisca 1.4s infinite}
+  @keyframes pisca{50%{opacity:.25}}
+  .obra .card video{aspect-ratio:4/5;object-fit:cover}
+
+  /* passo a passo */
+  .linha{position:relative;max-width:620px;margin:0 auto;padding:10px 22px 20px}
+  .passo{position:relative;padding:0 0 46px 34px}
+  .passo:before{content:"";position:absolute;left:9px;top:30px;bottom:0;width:2px;background:linear-gradient(var(--gold),rgba(205,169,108,.15))}
+  .passo .bola{position:absolute;left:0;top:2px;width:20px;height:20px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px rgba(205,169,108,.2)}
+  .passo .et{font:700 11px Poppins;letter-spacing:.2em;color:var(--gold);margin-bottom:6px}
+  .passo h3{font-size:23px;margin-bottom:6px}
+  .passo p{opacity:.75;font-size:15px;line-height:1.5;margin-bottom:14px}
+  .pm{position:relative;border-radius:18px;overflow:hidden;background:#2a1408;margin-bottom:10px;box-shadow:0 16px 40px rgba(0,0,0,.45)}
+  .pm img,.pm video{aspect-ratio:4/5;object-fit:cover}
+  .pm2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .pm2 .pm img,.pm2 .pm video{aspect-ratio:3/4}
+  /* resultado */
+  .res{padding:56px 22px 40px;max-width:620px;margin:0 auto;text-align:center}
+  .res h2{font-size:28px;margin-bottom:8px}
+  .res h2 em{font-style:normal;color:var(--gold)}
+  .res .sub{opacity:.75;margin-bottom:22px}
+  .res .card{flex:none;width:100%;max-width:none;margin:0 auto 14px;text-align:left}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--wpp);color:#fff;font:700 15px Poppins;padding:16px 22px;border-radius:14px;text-decoration:none;width:100%;max-width:420px}
+  .rodape{padding:20px 24px 110px;text-align:center;font-size:12px;opacity:.45;line-height:1.6}
+  #fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;display:flex;justify-content:center;transform:translateY(140px);transition:transform .35s}
+  #fixo.on{transform:none}
+  #fixo .btn{box-shadow:0 10px 30px rgba(0,0,0,.35)}
+  #lembra{position:fixed;left:50%;top:14px;transform:translate(-50%,-80px);z-index:55;background:rgba(26,8,0,.85);border:1px solid rgba(205,169,108,.5);color:var(--gold);font:600 12px Poppins;padding:9px 15px;border-radius:30px;transition:transform .35s;white-space:nowrap;backdrop-filter:blur(6px)}
+  #lembra.on{transform:translate(-50%,0)}
+  .surge{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}
+  .surge.on{opacity:1;transform:none}
+  @keyframes surge{from{opacity:0;transform:translateY(10px)}}
+</style>
+</head>
+<body oncontextmenu="return false">
+<div id="prog"></div>
+<div id="lembra">Seu modelo aparece no final ↓</div>
+
+<!-- 1. CAPA -->
+<section class="capa">
+  <img class="fundo" src="m/capa.jpg" alt="">
+  <img class="logo" src="../assets/logo-cream.png" alt="Wood House">
+  <div class="in">
+    <div class="tag">Preparado para você</div>
+    <h1><span id="ola">Olá!</span> Que tal se imaginar <em>morando aqui?</em></h1>
+    <p>Responda 2 perguntas de um toque. No final da página mostramos o modelo que mais combina com você.</p>
+  </div>
+</section>
+
+<!-- 2. QUIZ -->
+<section class="quiz" id="quiz">
+  <h2>1. Qual estilo te atrai mais?</h2>
+  <div class="sub"<!-- 3. PASSO A PASSO: so obra real -->
+<section class="filme surge"><div class="cab"><div class="tag">Como funciona</div><h2>O passo a passo de uma casa nossa, em obras reais</h2></div></section>
+<div class="linha">
+<div class="passo surge"><span class="bola"></span><div class="et">PASSO 1 DE 6 · A MADEIRA</div><h3>O caminhão chega com a madeira nobre</h3><p>A madeira é escolhida por nós e descarregada direto no terreno.</p><div class="pm"><video src="m/c-desc-munck.mp4" poster="m/c-desc-munck.jpg" muted loop playsinline preload="none"></video><div class="selo"><i></i>Descarregamento real</div></div><div class="pm"><video src="m/c-desc-tabuas.mp4" poster="m/c-desc-tabuas.jpg" muted loop playsinline preload="none"></video><div class="selo"><i></i>Tábuas aplainadas</div></div></div>
+<div class="passo surge"><span class="bola"></span><div class="et">PASSO 2 DE 6 · A BASE</div><h3>Uma base firme, feita para durar</h3><p>Ferragem, concreto bombeado e nível conferido antes de qualquer madeira subir.</p><div class="pm"><video src="m/c-concreto.mp4" poster="m/c-concreto.jpg" muted loop playsinline preload="none"></video><div class="selo"><i></i>Concretagem real</div></div></div>
+<div class="passo surge"><span class="bola"></span><div class="et">PASSO 3 DE 6 · A ESTRUTURA</div><h3>A estrutura sobe em dias</h3><p>A nossa equipe monta paredes e telhado. A mesma equipe do começo ao fim.</p><div class="pm"><video src="m/c-equipe.mp4" poster="m/c-equipe.jpg" muted loop playsinline preload="none"></video><div class="selo"><i></i>Equipe própria</div></div><div class="pm2"><div class="pm"><img src="m/real-equipe.jpg" alt=""></div><div class="pm"><img src="m/real-aframe.jpg" alt=""></div></div></div>
+<div class="passo surge"><span class="bola"></span><div class="et">PASSO 4 DE 6 · O FECHAMENTO</div><h3>A casa ganha forma</h3><p>Tábua a tábua, a casa fecha e já dá para sentir o tamanho de cada ambiente.</p><div class="pm"><video src="m/c-sobrado.mp4" poster="m/c-sobrado.jpg" muted loop playsinline preload="none"></video><div class="selo"><i></i>Sobrado, filmado por nós</div></div><div class="pm"><img src="m/real-sobrado.jpg" alt=""></div></div>
+<div class="passo surge"><span class="bola"></span><div class="et">PASSO 5 DE 6 · O ACABAMENTO</div><h3>Os detalhes feitos à mão</h3><p>Encaixe macho e fêmea, veneziana de madeira, forro aparente.</p><div class="pm2"><div class="pm"><img src="m/real-encaixe.jpg" alt=""></div><div class="pm"><img src="m/real-tabua.jpg" alt=""></div></div><div class="pm"><img src="m/real-interior.jpg" alt=""><div class="selo">Forro de madeira</div></div></div>
+<div class="passo surge"><span class="bola"></span><div class="et">PASSO 6 DE 6 · A ENTREGA</div><h3>E então, a chave na mão</h3><p>A casa pronta, do jeito que você imaginou.</p><div class="pm"><img src="m/real-fachada.jpg" alt=""><div class="selo">Casa entregue</div></div><div class="pm"><img src="m/capa.jpg" alt=""><div class="selo">Casa entregue</div></div><div class="pm"><img src="m/real-sala-pronta.jpg" alt=""><div class="selo">Ambientação ilustrativa</div></div></div>
+</div>
+ra.jpg" muted loop playsinline preload="none"></video><div class="selo"><i></i>A estrutura</div></div>
+    <div class="card"><video src="m/c-varanda.mp4" poster="m/c-varanda.jpg" muted loop playsinline preload="none"></video><div class="selo"><i></i>A varanda</div></div>
+    <div class="card"><img src="m/sala.jpg" alt=""><div class="selo">Casa entregue</div></div>
+  </div>
+  <div class="dica" style="color:#a8783a">Arraste para o lado <i>→</i></div>
+</section>
+
+<!-- PRONTA -->
+<section class="tela surge"><img src="m/real-fachada.jpg" alt=""><div class="in"><div class="tag">Casa entregue</div><h2>E então, a casa pronta</h2></div></section>
+<section class="tela surge"><img src="m/real-forro.jpg" alt=""><div class="in"><h2>Forro e tesouras de madeira aparente</h2></div></section>
+<section class="tela surge"><img src="m/real-sala-pronta.jpg" alt=""><div class="in"><div class="tag">Casa entregue · ambientação ilustrativa</div><h2>Pronta para viver</h2></div></section>
+<!-- 4. MODELOS -->
+<section class="gal surge">
+  <div class="cab"><div class="tag">Nossos modelos · imagens ilustrativas</div><h2>Escolha o seu, a gente constrói</h2></div>
+  <div class="trilho">
+    <div class="card"><img src="../assets/hero-pinheiro-madeira.jpg" style="object-position:45% 50%" alt=""><div class="rot"><span>Chalé</span><h3>Pinheiro</h3></div></div>
+    <div class="card"><img src="../assets/modelos/chale-canela-1.jpg" alt=""><div class="rot"><span>Chalé</span><h3>Canela</h3></div></div>
+    <div class="card"><img src="../assets/modelos/celeiro-montana-1.jpg" alt=""><div class="rot"><span>Celeiro</span><h3>Montana</h3></div></div>
+    <div class="card"><img src="../assets/modelos/celeiro-dakota-1.jpg" alt=""><div class="rot"><span>Celeiro</span><h3>Dakota</h3></div></div>
+    <div class="card"><img src="../assets/modelos/rancho-quintal-1.jpg" alt=""><div class="rot"><span>Rancho</span><h3>Quintal</h3></div></div>
+    <div class="card"><img src="../assets/modelos/rancho-varanda-1.jpg" alt=""><div class="rot"><span>Rancho</span><h3>Varanda</h3></div></div>
+    <div class="card"><img src="../assets/modelos/rancho-araucaria-1.jpg" alt=""><div class="rot"><span>Rancho</span><h3>Araucária</h3></div></div>
+  </div>
+  <div class="dica">Arraste para o lado <i>→</i></div>
+</section>
+
+<!-- 7. MADEIRA DE PERTO -->
+<section class="tela surge"><img src="m/madeiras-nobres.jpg" alt=""><div class="in"><div class="tag">A madeira</div><h2>Nobre, escolhida peça por peça</h2><p>Jatobá, grápia, cedro, cambará e angelim.</p></div></section>
+
+<!-- 8. RESULTADO -->
+<section class="res" id="res">
+  <div class="tag">O seu resultado</div>
+  <h2 id="resTit">O modelo que <em>combina com você</em></h2>
+  <div class="sub" id="resSub">Responda as 2 perguntas lá em cima para ver o seu.</div>
+  <div id="resCards"></div>
+  <a class="btn wpp" href="#">Quero ver esse no meu terreno</a>
+</section>
+<div class="rodape">Wood House Construtora e Incorporadora · Santa Catarina e Paraná<br>Material preparado <span id="para">exclusivamente para você</span>. Fotos e vídeos de obras reais da Wood House; imagens dos modelos são ilustrativas.</div>
+
+<div id="fixo"><a class="btn wpp" href="#">Falar com um consultor</a></div>
+
+<script>
+  var A = '../assets/';
+  var MODELOS = {
+    chale:   [['Pinheiro', A + 'hero-pinheiro-madeira.jpg'], ['Canela', A + 'modelos/chale-canela-1.jpg']],
+    celeiro: [['Montana', A + 'modelos/celeiro-montana-1.jpg'], ['Dakota', A + 'modelos/celeiro-dakota-1.jpg']],
+    rancho:  [['Quintal', A + 'modelos/rancho-quintal-1.jpg'], ['Varanda', A + 'modelos/rancho-varanda-1.jpg']]
+  };
+  var NOME_ESTILO = { chale: 'Chalé', celeiro: 'Celeiro', rancho: 'Rancho' };
+  var n = (new URLSearchParams(location.search).get('n') || '').replace(/[^\p{L} ]/gu, '').trim().split(' ')[0];
+  if (n) { document.getElementById('ola').textContent = n + '!'; document.getElementById('para').textContent = 'para ' + n; }
+  var resp = { estilo: '', terreno: '' };
+
+  function marca(grupo, chave) {
+    document.querySelectorAll('#' + grupo + ' [data-v]').forEach(function (el) {
+      el.addEventListener('click', function () {
+        document.querySelectorAll('#' + grupo + ' [data-v]').forEach(function (o) { o.classList.remove('sel'); });
+        el.classList.add('sel'); resp[chave] = el.dataset.v; atualiza();
+      });
+    });
+  }
+  marca('estilo', 'estilo'); marca('terreno', 'terreno');
+
+  function atualiza() {
+    var pronto = resp.estilo && resp.terreno;
+    document.getElementById('aviso').classList.toggle('on', !!pronto);
+    if (resp.estilo) {
+      var ms = MODELOS[resp.estilo];
+      document.getElementById('resTit').innerHTML = (n ? n + ', o seu é um ' : 'O seu é um ') + '<em>' + NOME_ESTILO[resp.estilo] + '</em>';
+      document.getElementById('resSub').textContent = 'Estes são os dois que mais combinam com o que você escolheu.';
+      document.getElementById('resCards').innerHTML = ms.map(function (m) {
+        return '<div class="card"><img src="' + m[1] + '" alt=""><div class="rot"><span>' + NOME_ESTILO[resp.estilo] + '</span><h3>' + m[0] + '</h3></div></div>';
+      }).join('');
+    }
+    var txt = 'Olá! Vi a apresentação da Wood House' + (n ? ', aqui é ' + n : '') + '.' +
+      (resp.estilo ? ' Gostei do estilo ' + NOME_ESTILO[resp.estilo] + ' (' + MODELOS[resp.estilo].map(function (m) { return m[0]; }).join(' e ') + ').' : '') +
+      (resp.terreno === 'sim' ? ' Já tenho terreno.' : resp.terreno === 'procurando' ? ' Estou procurando terreno.' : resp.terreno ? ' Ainda não tenho terreno.' : '') +
+      ' Quero conversar sobre a minha casa.';
+    document.querySelectorAll('a.wpp').forEach(function (a) { a.href = 'https://wa.me/554730910877?text=' + encodeURIComponent(txt); a.target = '_blank'; });
+  }
+  atualiza();
+
+  // filme: toca quando aparece na tela, para quando sai; toque liga o som
+  
+
+  // videos: so toca o que esta na tela (poupa o celular)
+  var vio = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.play().catch(function(){}); } else { e.target.pause(); } }); }, { threshold: .35 });
+  document.querySelectorAll('video').forEach(function (v) { vio.observe(v); });
+
+  // progresso, botao fixo e lembrete do resultado
+  var prog = document.getElementById('prog'), fixo = document.getElementById('fixo'), lembra = document.getElementById('lembra');
+  var quiz = document.getElementById('quiz'), res = document.getElementById('res');
+  addEventListener('scroll', function () {
+    var h = document.documentElement, y = h.scrollTop, p = y / (h.scrollHeight - h.clientHeight);
+    prog.style.width = (p * 100) + '%';
+    var depoisQuiz = y > quiz.offsetTop + quiz.offsetHeight - innerHeight * .3, antesRes = y + innerHeight < res.offsetTop + 120;
+    lembra.classList.toggle('on', depoisQuiz && antesRes && !!resp.estilo);
+    fixo.classList.toggle('on', depoisQuiz && antesRes);
+  }, { passive: true });
+
+  var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }); }, { threshold: .12 });
+  document.querySelectorAll('.surge').forEach(function (el) { io.observe(el); });
+</script>
+</body>
+</html>
