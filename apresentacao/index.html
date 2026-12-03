@@ -110,8 +110,8 @@
   #fixo .btn{box-shadow:0 10px 30px rgba(0,0,0,.35)}
   #lembra{position:fixed;left:50%;top:14px;transform:translate(-50%,-80px);z-index:55;background:rgba(26,8,0,.85);border:1px solid rgba(205,169,108,.5);color:var(--gold);font:600 12px Poppins;padding:9px 15px;border-radius:30px;transition:transform .35s;white-space:nowrap;backdrop-filter:blur(6px)}
   #lembra.on{transform:translate(-50%,0)}
-  .surge{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}
-  .surge.on{opacity:1;transform:none}
+  .js .surge{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}
+  .js .surge.on{opacity:1;transform:none}
   @keyframes surge{from{opacity:0;transform:translateY(10px)}}
 </style>
 </head>
@@ -145,7 +145,7 @@
 </div>
 ra.jpg" muted loop playsinline preload="none"></video><div class="selo"><i></i>A estrutura</div></div>
     <div class="card"><video src="m/c-varanda.mp4" poster="m/c-varanda.jpg" muted loop playsinline preload="none"></video><div class="selo"><i></i>A varanda</div></div>
-    <div class="card"><img src="m/sala.jpg" alt=""><div class="selo">Casa entregue</div></div>
+    
   </div>
   <div class="dica" style="color:#a8783a">Arraste para o lado <i>→</i></div>
 </section>
@@ -185,6 +185,7 @@ ra.jpg" muted loop playsinline preload="none"></video><div class="selo"><i></i>A
 <div id="fixo"><a class="btn wpp" href="#">Falar com um consultor</a></div>
 
 <script>
+  try {
   var A = '../assets/';
   var MODELOS = {
     chale:   [['Pinheiro', A + 'hero-pinheiro-madeira.jpg'], ['Canela', A + 'modelos/chale-canela-1.jpg']],
@@ -192,7 +193,7 @@ ra.jpg" muted loop playsinline preload="none"></video><div class="selo"><i></i>A
     rancho:  [['Quintal', A + 'modelos/rancho-quintal-1.jpg'], ['Varanda', A + 'modelos/rancho-varanda-1.jpg']]
   };
   var NOME_ESTILO = { chale: 'Chalé', celeiro: 'Celeiro', rancho: 'Rancho' };
-  var n = (new URLSearchParams(location.search).get('n') || '').replace(/[^\p{L} ]/gu, '').trim().split(' ')[0];
+  var n = ''; try { n = (decodeURIComponent((location.search.match(/[?&]n=([^&]*)/) || [])[1] || '').replace(/\+/g, ' ')).replace(/[<>"'&0-9]/g, '').trim().split(' ')[0]; } catch (e) {}
   if (n) { document.getElementById('ola').textContent = n + '!'; document.getElementById('para').textContent = 'para ' + n; }
   var resp = { estilo: '', terreno: '' };
 
@@ -243,8 +244,13 @@ ra.jpg" muted loop playsinline preload="none"></video><div class="selo"><i></i>A
     fixo.classList.toggle('on', depoisQuiz && antesRes);
   }, { passive: true });
 
-  var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }); }, { threshold: .12 });
-  document.querySelectorAll('.surge').forEach(function (el) { io.observe(el); });
+  // animacao de entrada: so liga se o navegador aguenta; o conteudo nunca fica escondido
+  if ('IntersectionObserver' in window) {
+    document.documentElement.classList.add('js');
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }); }, { threshold: 0, rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('.surge').forEach(function (el) { io.observe(el); });
+  }
+  } catch (erro) { document.documentElement.classList.remove('js'); }
 </script>
 </body>
 </html>
