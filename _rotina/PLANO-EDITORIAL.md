@@ -42,7 +42,6 @@ ferir alguma regra, trocar por `[-]`, escrever o motivo no fim da linha e seguir
 O leitor é quem quer investir numa casa de madeira bonita e imponente: nunca escrever para
 quem procura a opção mais barata.
 
-- [x] **sobrado de madeira e alvenaria** (#1080) · sinais da busca: casa de padrão, dúvida de quem está decidindo · `sobrado-madeira-nobre-alvenaria.html`
 - [ ] **sobrado de madeira valor** (#77) · sinais da busca: casa de padrão, intenção de compra
 <!-- PESQUISADOR:FIM -->
 
