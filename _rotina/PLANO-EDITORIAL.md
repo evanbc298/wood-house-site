@@ -42,7 +42,7 @@ ferir alguma regra, trocar por `[-]`, escrever o motivo no fim da linha e seguir
 O leitor é quem quer investir numa casa de madeira bonita e imponente: nunca escrever para
 quem procura a opção mais barata.
 
-- [ ] **sobrado de madeira e alvenaria** (#1080) · sinais da busca: casa de padrão, dúvida de quem está decidindo
+- [x] **sobrado de madeira e alvenaria** (#1080) · sinais da busca: casa de padrão, dúvida de quem está decidindo · `sobrado-madeira-nobre-alvenaria.html`
 - [ ] **sobrado de madeira valor** (#77) · sinais da busca: casa de padrão, intenção de compra
 <!-- PESQUISADOR:FIM -->
 
@@ -104,6 +104,7 @@ Fica por último, e continua bloqueado:
 | 24/11/2026 | Dá para baixar um projeto de chalé de madeira em PDF grátis? | `projeto-chale-de-madeira-pdf-gratis.html` |
 | 27/11/2026 | Como é um projeto de rancho de madeira nobre? | `projeto-rancho-madeira-nobre.html` |
 | 01/12/2026 | Dá para ter churrasqueira num rancho de madeira nobre? | `rancho-madeira-nobre-churrasqueira.html` |
+| 04/12/2026 | Dá para fazer um sobrado combinando madeira nobre e alvenaria? | `sobrado-madeira-nobre-alvenaria.html` |
 
 ## Dúvidas para o Evan
 
@@ -238,3 +239,7 @@ Perguntas que apareceram escrevendo e que ninguém deve responder por conta pró
   também o item #81 da Fila do Pesquisador ("projeto sobrado de madeira") como já respondido em
   `projeto-casa-de-madeira-2-andares.html`, que já tem seção dedicada ao exemplo do Sobrado
   Maringá e ao investimento num sobrado, sem escrever artigo novo para ele.
+- Em 04/12/2026, décima quarta rodada seguida com o mesmo bloqueio (`connect_rejected`, 403, do
+  proxy do ambiente, não do site). O código e o registro de
+  `blog/sobrado-madeira-nobre-alvenaria.html` (card, sitemap, FAQPage, llms.txt) foram feitos e
+  revisados manualmente, só falta a confirmação visual de que a página está no ar.
