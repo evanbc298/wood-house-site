@@ -42,7 +42,7 @@ ferir alguma regra, trocar por `[-]`, escrever o motivo no fim da linha e seguir
 O leitor é quem quer investir numa casa de madeira bonita e imponente: nunca escrever para
 quem procura a opção mais barata.
 
-- [x] **sobrado de madeira valor** (#77) · sinais da busca: casa de padrão, intenção de compra · publicado em `quanto-custa-sobrado-madeira-nobre.html`
+_Sem tema novo nesta semana. Seguir pela fila de baixo._
 <!-- PESQUISADOR:FIM -->
 
 ## Fila (o próximo é sempre o primeiro da lista)
