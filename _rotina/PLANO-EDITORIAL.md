@@ -243,3 +243,7 @@ Perguntas que apareceram escrevendo e que ninguém deve responder por conta pró
   proxy do ambiente, não do site). O código e o registro de
   `blog/sobrado-madeira-nobre-alvenaria.html` (card, sitemap, FAQPage, llms.txt) foram feitos e
   revisados manualmente, só falta a confirmação visual de que a página está no ar.
+- Em 08/12/2026, décima quinta rodada seguida com o mesmo bloqueio (`connect_rejected`, HTTP 403,
+  do proxy do ambiente, não do site). O código e o registro de
+  `blog/quanto-custa-sobrado-madeira-nobre.html` (card, sitemap, FAQPage, llms.txt) foram feitos
+  e revisados manualmente, só falta a confirmação visual de que a página está no ar.
