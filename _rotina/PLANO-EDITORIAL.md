@@ -42,7 +42,7 @@ ferir alguma regra, trocar por `[-]`, escrever o motivo no fim da linha e seguir
 O leitor é quem quer investir numa casa de madeira bonita e imponente: nunca escrever para
 quem procura a opção mais barata.
 
-- [ ] **sobrado de madeira valor** (#77) · sinais da busca: casa de padrão, intenção de compra
+- [x] **sobrado de madeira valor** (#77) · sinais da busca: casa de padrão, intenção de compra · publicado em `quanto-custa-sobrado-madeira-nobre.html`
 <!-- PESQUISADOR:FIM -->
 
 ## Fila (o próximo é sempre o primeiro da lista)
@@ -104,6 +104,7 @@ Fica por último, e continua bloqueado:
 | 27/11/2026 | Como é um projeto de rancho de madeira nobre? | `projeto-rancho-madeira-nobre.html` |
 | 01/12/2026 | Dá para ter churrasqueira num rancho de madeira nobre? | `rancho-madeira-nobre-churrasqueira.html` |
 | 04/12/2026 | Dá para fazer um sobrado combinando madeira nobre e alvenaria? | `sobrado-madeira-nobre-alvenaria.html` |
+| 08/12/2026 | Quanto custa um sobrado de madeira nobre? | `quanto-custa-sobrado-madeira-nobre.html` |
 
 ## Dúvidas para o Evan
 
