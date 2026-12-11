@@ -52,8 +52,8 @@ Evan. São perguntas que quem pesquisa casa de madeira faz. Vale a regra de ouro
 não estiver neste plano nem no site vira pergunta em "Dúvidas para o Evan", nunca número
 inventado.
 
-1. **Casa de madeira é segura contra incêndio?** Como a madeira maciça se comporta no fogo e o
-   que a instalação elétrica tem a ver com isso.
+1. [x] **Casa de madeira é segura contra incêndio?** Como a madeira maciça se comporta no fogo e o
+   que a instalação elétrica tem a ver com isso. Publicado em 11/12/2026, `casa-de-madeira-segura-contra-incendio.html`.
 2. **Casa de madeira no litoral: a maresia estraga?** Cuidados de projeto e de manutenção perto do mar.
 3. **Dá para fazer sobrado em madeira nobre?** O que muda na estrutura, no prazo e no uso. Linkar
    para a página do Sobrado Maringá.
@@ -105,6 +105,7 @@ Fica por último, e continua bloqueado:
 | 01/12/2026 | Dá para ter churrasqueira num rancho de madeira nobre? | `rancho-madeira-nobre-churrasqueira.html` |
 | 04/12/2026 | Dá para fazer um sobrado combinando madeira nobre e alvenaria? | `sobrado-madeira-nobre-alvenaria.html` |
 | 08/12/2026 | Quanto custa um sobrado de madeira nobre? | `quanto-custa-sobrado-madeira-nobre.html` |
+| 11/12/2026 | Casa de madeira nobre maciça é segura contra incêndio? | `casa-de-madeira-segura-contra-incendio.html` |
 
 ## Dúvidas para o Evan
 
@@ -247,3 +248,10 @@ Perguntas que apareceram escrevendo e que ninguém deve responder por conta pró
   do proxy do ambiente, não do site). O código e o registro de
   `blog/quanto-custa-sobrado-madeira-nobre.html` (card, sitemap, FAQPage, llms.txt) foram feitos
   e revisados manualmente, só falta a confirmação visual de que a página está no ar.
+- Em 11/12/2026, décima sexta rodada seguida com o mesmo bloqueio (`connect_rejected`, HTTP 403,
+  do proxy do ambiente, não do site). O código e o registro de
+  `blog/casa-de-madeira-segura-contra-incendio.html` (card, sitemap, FAQPage, llms.txt) foram
+  feitos e revisados manualmente, só falta a confirmação visual de que a página está no ar. Como
+  a Fila do Pesquisador estava vazia ("Sem tema novo nesta semana"), usei o item 1 da fila de
+  baixo, que estava parado desde a reposição de 06/10/2026. O próximo tema automático passa a
+  ser o item 2 (maresia no litoral).
