@@ -54,7 +54,8 @@ inventado.
 
 1. [x] **Casa de madeira é segura contra incêndio?** Como a madeira maciça se comporta no fogo e o
    que a instalação elétrica tem a ver com isso. Publicado em 11/12/2026, `casa-de-madeira-segura-contra-incendio.html`.
-2. **Casa de madeira no litoral: a maresia estraga?** Cuidados de projeto e de manutenção perto do mar.
+2. [x] **Casa de madeira no litoral: a maresia estraga?** Cuidados de projeto e de manutenção perto do mar.
+   Publicado em 15/12/2026, `casa-de-madeira-litoral-maresia.html`.
 3. **Dá para fazer sobrado em madeira nobre?** O que muda na estrutura, no prazo e no uso. Linkar
    para a página do Sobrado Maringá.
 4. **Precisa de alvará e projeto aprovado para construir casa de madeira?** O caminho na prefeitura,
@@ -106,6 +107,7 @@ Fica por último, e continua bloqueado:
 | 04/12/2026 | Dá para fazer um sobrado combinando madeira nobre e alvenaria? | `sobrado-madeira-nobre-alvenaria.html` |
 | 08/12/2026 | Quanto custa um sobrado de madeira nobre? | `quanto-custa-sobrado-madeira-nobre.html` |
 | 11/12/2026 | Casa de madeira nobre maciça é segura contra incêndio? | `casa-de-madeira-segura-contra-incendio.html` |
+| 15/12/2026 | Casa de madeira no litoral: a maresia estraga? | `casa-de-madeira-litoral-maresia.html` |
 
 ## Dúvidas para o Evan
 
