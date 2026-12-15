@@ -257,3 +257,10 @@ Perguntas que apareceram escrevendo e que ninguém deve responder por conta pró
   a Fila do Pesquisador estava vazia ("Sem tema novo nesta semana"), usei o item 1 da fila de
   baixo, que estava parado desde a reposição de 06/10/2026. O próximo tema automático passa a
   ser o item 2 (maresia no litoral).
+- Em 15/12/2026, décima sétima rodada seguida com o mesmo bloqueio (`connect_rejected`, HTTP 403,
+  do proxy do ambiente, não do site). O código e o registro de
+  `blog/casa-de-madeira-litoral-maresia.html` (card, sitemap, FAQPage, llms.txt) foram feitos e
+  revisados manualmente, só falta a confirmação visual de que a página está no ar. A Fila do
+  Pesquisador seguia vazia, então usei o item 2 da fila de baixo (maresia no litoral). O próximo
+  tema automático passa a ser o item 3 (sobrado em madeira nobre, que já linka para a página do
+  Sobrado Maringá).
