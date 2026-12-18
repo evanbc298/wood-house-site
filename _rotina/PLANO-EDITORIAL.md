@@ -269,3 +269,9 @@ Perguntas que apareceram escrevendo e que ninguém deve responder por conta pró
   Pesquisador seguia vazia, então usei o item 2 da fila de baixo (maresia no litoral). O próximo
   tema automático passa a ser o item 3 (sobrado em madeira nobre, que já linka para a página do
   Sobrado Maringá).
+- Em 18/12/2026, décima oitava rodada seguida com o mesmo bloqueio (`connect_rejected`, HTTP 403,
+  do proxy do ambiente, não do site). O item 3 da fila (sobrado em madeira nobre) já estava
+  respondido em `projeto-casa-de-madeira-2-andares.html`, `sobrado-madeira-nobre-alvenaria.html` e
+  `quanto-custa-sobrado-madeira-nobre.html`, então marquei `[-]` e segui para o item 4. O código e
+  o registro de `blog/alvara-projeto-aprovado-casa-madeira.html` (card, sitemap, FAQPage, llms.txt)
+  foram feitos e revisados manualmente, só falta a confirmação visual de que a página está no ar.
