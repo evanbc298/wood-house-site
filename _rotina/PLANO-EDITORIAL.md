@@ -56,10 +56,14 @@ inventado.
    que a instalação elétrica tem a ver com isso. Publicado em 11/12/2026, `casa-de-madeira-segura-contra-incendio.html`.
 2. [x] **Casa de madeira no litoral: a maresia estraga?** Cuidados de projeto e de manutenção perto do mar.
    Publicado em 15/12/2026, `casa-de-madeira-litoral-maresia.html`.
-3. **Dá para fazer sobrado em madeira nobre?** O que muda na estrutura, no prazo e no uso. Linkar
-   para a página do Sobrado Maringá.
-4. **Precisa de alvará e projeto aprovado para construir casa de madeira?** O caminho na prefeitura,
-   em linhas gerais, sem citar regra de município específico.
+3. [-] **Dá para fazer sobrado em madeira nobre?** O que muda na estrutura, no prazo e no uso. Linkar
+   para a página do Sobrado Maringá. Já respondido em `projeto-casa-de-madeira-2-andares.html` (estrutura,
+   prazo, uso e link para o Sobrado Maringá), com `sobrado-madeira-nobre-alvenaria.html` cobrindo a
+   variante mista e `quanto-custa-sobrado-madeira-nobre.html` cobrindo o investimento. Não escrevi
+   artigo novo para não duplicar.
+4. [x] **Precisa de alvará e projeto aprovado para construir casa de madeira?** O caminho na prefeitura,
+   em linhas gerais, sem citar regra de município específico. Publicado em 18/12/2026,
+   `alvara-projeto-aprovado-casa-madeira.html`.
 5. **Chalé de madeira para alugar por temporada vale a pena?** O que pensar antes, sem prometer
    retorno nem citar valor de diária.
 6. **Casa de madeira nobre ou steel frame: qual a diferença?** Comparativo no mesmo tom do artigo
@@ -108,6 +112,7 @@ Fica por último, e continua bloqueado:
 | 08/12/2026 | Quanto custa um sobrado de madeira nobre? | `quanto-custa-sobrado-madeira-nobre.html` |
 | 11/12/2026 | Casa de madeira nobre maciça é segura contra incêndio? | `casa-de-madeira-segura-contra-incendio.html` |
 | 15/12/2026 | Casa de madeira no litoral: a maresia estraga? | `casa-de-madeira-litoral-maresia.html` |
+| 18/12/2026 | Precisa de alvará e projeto aprovado para construir casa de madeira? | `alvara-projeto-aprovado-casa-madeira.html` |
 
 ## Dúvidas para o Evan
 
