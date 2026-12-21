@@ -42,7 +42,7 @@ ferir alguma regra, trocar por `[-]`, escrever o motivo no fim da linha e seguir
 O leitor é quem quer investir numa casa de madeira bonita e imponente: nunca escrever para
 quem procura a opção mais barata.
 
-_Sem tema novo nesta semana. Seguir pela fila de baixo._
+- [ ] **projeto de casa de vidro e madeira** (#2291) · sinais da busca: casa de padrão, intenção de compra
 <!-- PESQUISADOR:FIM -->
 
 ## Fila (o próximo é sempre o primeiro da lista)
