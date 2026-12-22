@@ -42,7 +42,7 @@ ferir alguma regra, trocar por `[-]`, escrever o motivo no fim da linha e seguir
 O leitor é quem quer investir numa casa de madeira bonita e imponente: nunca escrever para
 quem procura a opção mais barata.
 
-- [ ] **projeto de casa de vidro e madeira** (#2291) · sinais da busca: casa de padrão, intenção de compra
+- [x] **projeto de casa de vidro e madeira** (#2291) · sinais da busca: casa de padrão, intenção de compra · publicado em `projeto-casa-de-madeira-vidro.html`
 <!-- PESQUISADOR:FIM -->
 
 ## Fila (o próximo é sempre o primeiro da lista)
@@ -113,6 +113,7 @@ Fica por último, e continua bloqueado:
 | 11/12/2026 | Casa de madeira nobre maciça é segura contra incêndio? | `casa-de-madeira-segura-contra-incendio.html` |
 | 15/12/2026 | Casa de madeira no litoral: a maresia estraga? | `casa-de-madeira-litoral-maresia.html` |
 | 18/12/2026 | Precisa de alvará e projeto aprovado para construir casa de madeira? | `alvara-projeto-aprovado-casa-madeira.html` |
+| 22/12/2026 | Como é um projeto de casa de madeira nobre com vidro? | `projeto-casa-de-madeira-vidro.html` |
 
 ## Dúvidas para o Evan
 
@@ -275,3 +276,13 @@ Perguntas que apareceram escrevendo e que ninguém deve responder por conta pró
   `quanto-custa-sobrado-madeira-nobre.html`, então marquei `[-]` e segui para o item 4. O código e
   o registro de `blog/alvara-projeto-aprovado-casa-madeira.html` (card, sitemap, FAQPage, llms.txt)
   foram feitos e revisados manualmente, só falta a confirmação visual de que a página está no ar.
+- Em 22/12/2026, décima nona rodada seguida com o mesmo bloqueio (`connect_rejected`, HTTP 403,
+  do proxy do ambiente, não do site, confirmado de novo com `curl` para `whconstrutora.com.br`).
+  Desta vez o tema veio da Fila do Pesquisador (#2291, "projeto de casa de vidro e madeira"), que
+  já tinha prioridade sobre a fila de baixo. É próximo do artigo `casa-madeira-alvenaria-vidro.html`
+  (que trata madeira, alvenaria e vidro juntos), mas o sinal de busca pedia especificamente o
+  projeto de madeira com vidro, sem alvenaria, no formato "como é um projeto de X" já usado em
+  outros artigos, então escrevi o artigo novo em vez de marcar como já respondido, e linkei os dois
+  um no outro para quem quiser a variante com alvenaria. O código e o registro de
+  `blog/projeto-casa-de-madeira-vidro.html` (card, sitemap, FAQPage, llms.txt) foram feitos e
+  revisados manualmente, só falta a confirmação visual de que a página está no ar.
