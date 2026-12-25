@@ -64,8 +64,8 @@ inventado.
 4. [x] **Precisa de alvará e projeto aprovado para construir casa de madeira?** O caminho na prefeitura,
    em linhas gerais, sem citar regra de município específico. Publicado em 18/12/2026,
    `alvara-projeto-aprovado-casa-madeira.html`.
-5. **Chalé de madeira para alugar por temporada vale a pena?** O que pensar antes, sem prometer
-   retorno nem citar valor de diária.
+5. [x] **Chalé de madeira para alugar por temporada vale a pena?** O que pensar antes, sem prometer
+   retorno nem citar valor de diária. Publicado em 25/12/2026, `chale-de-madeira-temporada-vale-a-pena.html`.
 6. **Casa de madeira nobre ou steel frame: qual a diferença?** Comparativo no mesmo tom do artigo
    de madeira e alvenaria.
 7. **Como é a obra de uma casa de madeira, etapa por etapa?** Da fundação à entrega, na ordem em
@@ -114,6 +114,7 @@ Fica por último, e continua bloqueado:
 | 15/12/2026 | Casa de madeira no litoral: a maresia estraga? | `casa-de-madeira-litoral-maresia.html` |
 | 18/12/2026 | Precisa de alvará e projeto aprovado para construir casa de madeira? | `alvara-projeto-aprovado-casa-madeira.html` |
 | 22/12/2026 | Como é um projeto de casa de madeira nobre com vidro? | `projeto-casa-de-madeira-vidro.html` |
+| 25/12/2026 | Chalé de madeira nobre para alugar por temporada vale a pena? | `chale-de-madeira-temporada-vale-a-pena.html` |
 
 ## Dúvidas para o Evan
 
@@ -286,3 +287,8 @@ Perguntas que apareceram escrevendo e que ninguém deve responder por conta pró
   um no outro para quem quiser a variante com alvenaria. O código e o registro de
   `blog/projeto-casa-de-madeira-vidro.html` (card, sitemap, FAQPage, llms.txt) foram feitos e
   revisados manualmente, só falta a confirmação visual de que a página está no ar.
+- Em 25/12/2026, vigésima rodada seguida com o mesmo bloqueio (`connect_rejected`, HTTP 403, do
+  proxy do ambiente, não do site). Usei o item 5 da fila de baixo (chalé para temporada), já que
+  a Fila do Pesquisador seguia vazia. O código e o registro de
+  `blog/chale-de-madeira-temporada-vale-a-pena.html` (card, sitemap, FAQPage, llms.txt) foram
+  feitos e revisados manualmente, só falta a confirmação visual de que a página está no ar.
